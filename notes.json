@@ -1,0 +1,21 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "forklift_with_stack"
+    },
+    {
+      "id": 1,
+      "name": "forklift_without_stack"
+    },
+    {
+      "id": 2,
+      "name": "truck"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

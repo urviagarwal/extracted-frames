@@ -1,0 +1,3 @@
+forklift_with_stack
+forklift_without_stack
+truck
